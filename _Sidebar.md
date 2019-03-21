@@ -1,2 +1,3 @@
 # Getting Started
-[[Home]]
+**中文文档**
+[[开始]]
